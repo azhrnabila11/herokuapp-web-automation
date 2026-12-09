@@ -22,7 +22,7 @@ Dokumen perencanaan pengujian lengkap tersedia di [docs/test_cases_herokuapp.xls
 ## 📂 Struktur Proyek
 ```text
 herokuapp-automation/
-├── docs/                   # Dokumentasi Test Plan (Excel)
+├── docs/                   # Dokumentasi Test Case (Excel)
 ├── reports/                # Laporan hasil eksekusi HTML & screenshot
 ├── tests/                  # Kode pengujian & konfigurasi Pytest
 │   ├── conftest.py         # Setup/Teardown browser & hook auto-screenshot
